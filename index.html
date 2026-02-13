@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Special Surprise</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', cursive;
+            text-align: center;
+            background: linear-gradient(135deg, #ff4e50, #ff9a9e);
+            color: white;
+            overflow: hidden;
+        }
+
+        .container {
+            margin-top: 100px;
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        h1 {
+            font-size: 50px;
+            margin-bottom: 20px;
+        }
+
+        h2 {
+            font-size: 35px;
+            margin-bottom: 30px;
+        }
+
+        .heart {
+            font-size: 60px;
+            animation: beat 1s infinite;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 30px;
+            background-color: white;
+            color: #ff4e50;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #ffe6e6;
+            transform: scale(1.1);
+        }
+
+        @keyframes beat {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.2); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="heart">❤️</div>
+    <h1>Prisga 💖</h1>
+    <h2>Will you be my Valentine?</h2>
+    <button onclick="showMessage()">Click for a Surprise</button>
+</div>
+
+<script>
+    function showMessage() {
+        alert("You make my world brighter every single day. 💕 I would be the happiest person if you say YES!");
+    }
+</script>
+
+</body>
+</html>
